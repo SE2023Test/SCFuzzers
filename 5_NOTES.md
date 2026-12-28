@@ -12,4 +12,4 @@ This could partly explain why ItyFuzz’s coverage gains appeared proportional t
 
 Separately, as I recall, the version of EF/CF used in our experiments had an initialization phase that lasted about one second. To account for this, I manually inserted a zero for the first second in the final array of averaged coverage values and removed the value at 1,800 seconds.
 
-In my assessment, this error does not materially affect the survey’s overall conclusions or main findings. I apologize for the oversight and am considering a clarification on arXiv.
+In my assessment, this error does not materially affect the survey’s overall conclusions or main findings. Its impact is limited to ItyFuzz’s coverage curve in Figure 5. ItyFuzz was excluded from the vulnerability detection due to a lack of built-in oracles, this error **does not** affect our findings on the other four RQs or our conclusion that ConFuzzius performed best overall (p. 10). I apologize for the oversight and am considering a clarification on arXiv.

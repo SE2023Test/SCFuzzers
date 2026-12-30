@@ -4,7 +4,7 @@ Over Christmas, I used my free GPT quota to review my papers and drafts. GPT fla
 
 The raw data are no longer available since four years have passed,  but I recovered an early version of the Python plotting script from my email.
 
-For each second, the script averaged each tool’s code coverage across datasets, weighting each dataset by its number of contracts:
+For each second, the script averaged each tool’s code coverage gains across datasets, weighting each dataset by its number of contracts:
 
 For some datasets, I probably used the correct contract count as the weight but mistakenly referenced EF/CF’s coverage (`y_cf_efcf`) instead of ItyFuzz’s (`y_cf_ityfuzz`) when calculating ItyFuzz’s average. This may have resulted from a copy-and-paste error or a typo, given the many similar variable names in the script. 
 

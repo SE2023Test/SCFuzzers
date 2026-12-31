@@ -11,10 +11,8 @@ After reviewing the script, I believe I have identified the source of the proble
 ```
 y_cf_draw_ityfuzz = ....... # Process previous datasets for ItyFuzz
 
-# Process another dataset for ItyFuzz
 y_cf_draw_ityfuzz = readData("../datasetX/ityfuzz.txt")
 number = ...  # Number of contracts tested
-
 if int(number) > 0:
     totalNumber = totalNumber + int(number)
     y_cf_draw_ityfuzz = numpy.array(y_cf_draw_ityfuzz) * int(number)
